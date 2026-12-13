@@ -1,0 +1,10 @@
+{
+  "name": "VYRO",
+  "short_name": "VYRO",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090711",
+  "theme_color": "#090711",
+  "description": "Connect. Create. Discover. Developed by SILE.",
+  "icons": []
+}

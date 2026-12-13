@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="VYRO — Connect. Create. Discover. Developed by SILE.">
+  <title>VYRO — Connect. Create. Discover.</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="splash" id="splash">
+    <div class="splash-mark">V<span>⌁</span></div>
+    <div class="splash-name">VYRO</div>
+    <div class="splash-tag">CONNECT. CREATE. DISCOVER.</div>
+    <div class="splash-credit">Developed by <b>SILE</b></div>
+  </div>
+
+  <div class="app-shell" id="app">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="VYRO home">VYRO<span class="dot">.</span></a>
+      <div class="top-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+        <button class="avatar tiny" aria-label="Your profile">S</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="view active" id="worldView">
+        <div class="welcome-row">
+          <div><p class="eyebrow">YOUR WORLD, IN MOTION</p><h1>Good afternoon<span class="purple">.</span></h1></div>
+          <span class="online-pill"><i></i> Your space</span>
+        </div>
+
+        <section class="pulse-card">
+          <div class="pulse-orbit orbit-one"></div><div class="pulse-orbit orbit-two"></div>
+          <div class="pulse-content">
+            <span class="card-kicker">THE VYRO PULSE</span>
+            <h2>What’s happening<br>in your world?</h2>
+            <p>Share a moment. Start a conversation. Find your people.</p>
+            <button class="light-button" data-go="create">Create a moment <span>↗</span></button>
+          </div>
+          <div class="pulse-symbol">V</div>
+        </section>
+
+        <div class="section-heading"><div><p class="eyebrow">FROM YOUR CIRCLE</p><h2>Recent moments</h2></div><button class="text-button" data-go="explore">Explore ↗</button></div>
+        <div class="moment-strip">
+          <button class="moment add-moment" data-go="create"><span class="moment-ring add-ring">＋</span><b>Your moment</b><small>Share something</small></button>
+          <button class="moment"><span class="moment-ring ring-a">AM</span><b>Amara</b><small>12 min ago</small></button>
+          <button class="moment"><span class="moment-ring ring-b">JK</span><b>Jay K</b><small>28 min ago</small></button>
+          <button class="moment"><span class="moment-ring ring-c">N</span><b>Nosa</b><small>1 hr ago</small></button>
+        </div>
+
+        <div class="section-heading feed-heading"><div><p class="eyebrow">A LITTLE OF EVERYTHING</p><h2>Across VYRO</h2></div><span class="live-label">● LIVE FEED</span></div>
+        <div id="postList" class="post-list">
+          <article class="post-card">
+            <div class="post-author"><div class="avatar avatar-purple">AM</div><div><b>Amara M.</b><small>Creative corner · 18 min</small></div><button class="more-btn">···</button></div>
+            <div class="post-art art-sunset"><span>COLLECT<br>THE MOMENTS.</span><small>01 / 04 — CITY NOTES</small></div>
+            <p class="post-caption">A quiet evening, a full mind, and a city that never stops moving.</p>
+            <div class="post-actions"><button class="react-btn">♡ <span>128</span></button><button>◌ <span>24 replies</span></button><button>↗ <span>Share</span></button><button class="save-btn">⌑</button></div>
+          </article>
+          <article class="post-card">
+            <div class="post-author"><div class="avatar avatar-blue">JK</div><div><b>Jay K.</b><small>Sound & culture · 43 min</small></div><button class="more-btn">···</button></div>
+            <div class="post-art art-night"><span>FIND YOUR<br>FREQUENCY.</span><small>VYRO SOUND / 02</small></div>
+            <p class="post-caption">New sounds, new perspectives. What’s on your playlist today?</p>
+            <div class="post-actions"><button class="react-btn">♡ <span>86</span></button><button>◌ <span>11 replies</span></button><button>↗ <span>Share</span></button><button class="save-btn">⌑</button></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="exploreView">
+        <p class="eyebrow">FIND YOUR NEXT INTEREST</p><h1>Explore<span class="purple">.</span></h1>
+        <div class="search-box"><span>⌕</span><input id="exploreSearch" placeholder="Search people, ideas, places..." /></div>
+        <div class="topic-grid">
+          <button class="topic topic-large"><span>01 / CULTURE</span><b>Culture<br>& stories</b><small>Ideas worth sharing ↗</small></button>
+          <button class="topic topic-tech"><span>02 / TECH</span><b>Future<br>thinking</b><small>What's next ↗</small></button>
+          <button class="topic topic-sound"><span>03 / SOUND</span><b>Sound<br>lab</b><small>Hear something new ↗</small></button>
+          <button class="topic topic-people"><span>04 / PEOPLE</span><b>Find<br>your circle</b><small>Meet the community ↗</small></button>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">MOVING THROUGH VYRO</p><h2>Popular now</h2></div></div>
+        <div class="trend-row"><span class="trend-number">01</span><div><b>#AfterHours</b><small>Late-night creativity</small></div><span class="trend-arrow">↗</span></div>
+        <div class="trend-row"><span class="trend-number">02</span><div><b>#MadeItMyself</b><small>People making things happen</small></div><span class="trend-arrow">↗</span></div>
+        <div class="trend-row"><span class="trend-number">03</span><div><b>#AroundTheWorld</b><small>Places, people and perspectives</small></div><span class="trend-arrow">↗</span></div>
+      </section>
+
+      <section class="view" id="createView">
+        <p class="eyebrow">PUT SOMETHING INTO THE WORLD</p><h1>Create<span class="purple">.</span></h1>
+        <div class="create-intro"><div class="create-icon">＋</div><h2>Your next moment starts here.</h2><p>Post an update, share a photo or bring a video into your VYRO world.</p></div>
+        <form id="postForm" class="create-form">
+          <label for="postText">What's on your mind?</label>
+          <textarea id="postText" maxlength="400" placeholder="Write something worth sharing..." required></textarea>
+          <div class="form-bottom"><span>Keep it real. Keep it yours.</span><span id="charCount">0 / 400</span></div>
+          <button class="primary-button" type="submit">Publish moment <span>↗</span></button>
+        </form>
+        <div class="media-options"><button>▧ <span>Photo</span></button><button>▷ <span>Video</span></button><button>◉ <span>Feeling</span></button></div>
+      </section>
+
+      <section class="view" id="connectView">
+        <p class="eyebrow">YOUR PEOPLE, ONE PLACE</p><h1>Connect<span class="purple">.</span></h1>
+        <div class="connect-tabs"><button class="selected">Messages</button><button>Groups</button><button>Calls</button></div>
+        <div class="message-search">⌕ <span>Find a conversation</span></div>
+        <div class="chat-list">
+          <button class="chat-item"><div class="avatar avatar-purple">AM</div><div class="chat-info"><b>Amara M.</b><small>Sent you a moment</small></div><time>2m</time><i class="unread"></i></button>
+          <button class="chat-item"><div class="avatar avatar-blue">JK</div><div class="chat-info"><b>Jay K.</b><small>Voice note · 0:18</small></div><time>24m</time></button>
+          <button class="chat-item"><div class="avatar avatar-orange">NV</div><div class="chat-info"><b>Nosa V.</b><small>Are we still on for later?</small></div><time>1h</time></button>
+          <button class="chat-item"><div class="avatar avatar-green">VC</div><div class="chat-info"><b>VYRO Creators</b><small>Ella: Welcome everyone ✨</small></div><time>3h</time><i class="unread"></i></button>
+        </div>
+        <div class="secure-note">◇ <span>Your conversations belong to you. Privacy controls are part of the build.</span></div>
+      </section>
+
+      <section class="view" id="meView">
+        <p class="eyebrow">YOUR SPACE ON VYRO</p><h1>My profile<span class="purple">.</span></h1>
+        <div class="profile-card"><div class="profile-cover"></div><div class="profile-main"><div class="avatar profile-avatar">S</div><button class="outline-button">Edit profile</button><h2>Your name</h2><p>@yourhandle</p><div class="profile-stats"><div><b>0</b><small>Moments</small></div><div><b>0</b><small>Followers</small></div><div><b>0</b><small>Following</small></div></div></div></div>
+        <div class="settings-list"><button>Personal information <span>›</span></button><button>Privacy & safety <span>›</span></button><button>Notifications <span>›</span></button><button>Account settings <span>›</span></button><button>About VYRO <span>›</span></button></div>
+        <p class="developer-credit">VYRO <span>·</span> Developed by <b>SILE</b></p>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-view="world"><span class="nav-glyph">⌂</span><small>World</small></button>
+      <button class="nav-item" data-view="explore"><span class="nav-glyph">⌕</span><small>Explore</small></button>
+      <button class="nav-item create-nav" data-view="create"><span class="create-nav-circle">＋</span><small>Create</small></button>
+      <button class="nav-item" data-view="connect"><span class="nav-glyph">◌</span><small>Connect</small></button>
+      <button class="nav-item" data-view="me"><span class="nav-glyph">◎</span><small>Me</small></button>
+    </nav>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
